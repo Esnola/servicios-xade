@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alojamiento web en un servidor propio · servicios.xade.es</title>
+<meta name="description" content="Alojamiento para webs PHP, Laravel y Node en un servidor propio en Marsella. Certificado HTTPS, bases de datos, copias en Google Drive y panel de control. 1 € al mes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="mark" href="#">servicios<span>.xade.es</span></a>
+  <nav>
+    <a href="#panel">El panel</a>
+    <a href="#incluye">Qué incluye</a>
+    <a href="#precio">Precio</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <p class="kicker">Alojamiento web · servidor propio</p>
+  <h1>Tu web en un servidor de verdad, con alguien que lo cuida.</h1>
+  <p class="lead">Un servidor Oracle de 4 núcleos y 23 GB de RAM en Marsella, con PHP, Laravel, Node, bases de datos y copias de seguridad ya montados. Tú subes la web; del resto nos ocupamos nosotros.</p>
+  <p class="cta-row"><a class="btn" href="#precio">Ver precio</a><span class="note">1 € al mes · sin permanencia</span></p>
+</section>
+
+<figure class="wide">
+  <img src="img/servidor.webp" width="1600" height="1000" alt="Panel de control: gráficas en directo de procesador, memoria, red y disco del servidor">
+  <figcaption>El panel muestra el servidor en directo, con una muestra cada 2 segundos. Los datos privados están difuminados.</figcaption>
+</figure>
+
+<section id="incluye" class="split">
+  <div class="side">
+    <h2>Qué incluye</h2>
+    <p>Esto es lo que funciona hoy en el servidor, no una lista de deseos.</p>
+  </div>
+  <dl class="list">
+    <div><dt>Lenguajes</dt><dd>PHP 8.2, 8.3, 8.4 y 8.5 (eliges versión por web), Laravel, Node con proceso siempre activo, y webs estáticas.</dd></div>
+    <div><dt>HTTPS</dt><dd>El certificado se pide solo cuando el dominio apunta al servidor y se renueva solo. Hoy todos los certificados tienen más de 60 días de margen.</dd></div>
+    <div><dt>Dominios</dt><dd>Añades el dominio, apuntas el DNS y el servidor lo comprueba cada 2 minutos. Si tu registrador lo permite, también llevamos tu zona DNS.</dd></div>
+    <div><dt>Bases de datos</dt><dd>MariaDB y PostgreSQL, con visor web para ver y editar tablas sin instalar nada.</dd></div>
+    <div><dt>Despliegue desde GitHub</dt><dd>Cada push a tu rama se compila y se publica. Si la compilación falla, la web que ya está online no se toca, y puedes volver a una versión anterior con un clic.</dd></div>
+    <div><dt>Copias de seguridad</dt><dd>Tres copias por semana, a las 4:00 de Madrid, guardadas en Google Drive. También puedes lanzar una a mano o subir una para restaurar.</dd></div>
+    <div><dt>Archivos y correo de pruebas</dt><dd>Gestor de archivos en el navegador y una bandeja de pruebas para ver los correos que envía tu web antes de lanzarla.</dd></div>
+  </dl>
+</section>
+
+<section id="panel" class="shots">
+  <h2>El panel, pestaña por pestaña</h2>
+  <p class="intro">Capturas reales del panel de administración. Nombres de dominio, direcciones, bases de datos y cuentas están difuminados.</p>
+
+  <figure class="row">
+    <img loading="lazy" src="img/sitios.webp" width="1600" height="733" alt="Pestaña Sitios: lista de webs con su tipo (Node, Laravel, PHP, estático) y botones de iniciar, reiniciar, parar y ver logs">
+    <figcaption><h3>Sitios</h3><p>Cada web con su tipo y su estado. Las de Node se inician, reinician y paran desde aquí, con sus logs a un clic.</p></figcaption>
+  </figure>
+
+  <figure class="row flip">
+    <img loading="lazy" src="img/dominios.webp" width="1600" height="1000" alt="Pestaña Dominios: formulario para añadir dominio y estado del DNS y del HTTPS de cada uno">
+    <figcaption><h3>Dominios</h3><p>Un formulario para añadir el dominio y, debajo, el estado de su DNS y de su certificado. Te dice qué registros crear.</p></figcaption>
+  </figure>
+
+  <figure class="row">
+    <img loading="lazy" src="img/bases.webp" width="1600" height="533" alt="Pestaña Bases de datos: crear una base nueva en MariaDB o PostgreSQL y lista de las existentes">
+    <figcaption><h3>Bases de datos</h3><p>Creas una base en MariaDB o PostgreSQL con un nombre y ya está. El visor web abre sus tablas.</p></figcaption>
+  </figure>
+
+  <figure class="row flip">
+    <img loading="lazy" src="img/estado.webp" width="1600" height="1000" alt="Pestaña Estado: disco, memoria y carga, servicios activos y caducidad de los certificados">
+    <figcaption><h3>Estado</h3><p>Disco, memoria y carga de un vistazo. Debajo, cada servicio del servidor en verde o en rojo, y cuándo caduca cada certificado.</p></figcaption>
+  </figure>
+
+  <figure class="row">
+    <img loading="lazy" src="img/copias.webp" width="1600" height="1000" alt="Pestaña Backups: última copia, dónde se guarda, crear copia ahora, frecuencia y retención">
+    <figcaption><h3>Backups</h3><p>Cuándo se hizo la última copia, dónde está y cuántas hay. Puedes crear una completa, solo de bases de datos o de una sola web.</p></figcaption>
+  </figure>
+</section>
+
+<section class="facts">
+  <h2>El servidor, en cifras</h2>
+  <ul>
+    <li><b>4</b><span>núcleos ARM (Neoverse-N1)</span></li>
+    <li><b>23 GB</b><span>de RAM, con unos 3 GB en uso</span></li>
+    <li><b>146 GB</b><span>de disco, 39 % ocupado</span></li>
+    <li><b>Marsella</b><span>centro de datos de Oracle Cloud</span></li>
+  </ul>
+  <p class="small">Cifras del panel el 21-12-2026. Cambian con el uso.</p>
+</section>
+
+<section id="precio" class="price">
+  <div>
+    <h2>Precio</h2>
+    <p>De momento, un precio simbólico mientras ponemos el servicio en marcha. Cuando haya planes distintos te avisamos antes de tocar nada.</p>
+  </div>
+  <div class="box">
+    <p class="amount">1 €<span> / mes</span></p>
+    <ul>
+      <li>Una web con su dominio y HTTPS</li>
+      <li>Base de datos si la necesitas</li>
+      <li>Copias automáticas</li>
+      <li>Acceso al panel</li>
+    </ul>
+    <a class="btn" href="mailto:?subject=Quiero%20una%20web%20en%20servicios.xade.es">Pedir mi web</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <p>servicios.xade.es · Servidor en Oracle Cloud, Marsella.</p>
+</footer>
+</body>
+</html>

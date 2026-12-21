@@ -1,0 +1,46 @@
+:root{--paper:#f6f1e8;--ink:#1d1a16;--mute:#6b6459;--line:#d9d0c0;--acc:#b2441f;--max:1080px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3,.amount,.mark{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;letter-spacing:-.01em}
+a{color:inherit}
+.top{max-width:var(--max);margin:0 auto;padding:22px 24px;display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.mark{font-size:20px;text-decoration:none}.mark span{color:var(--mute);font-weight:400}
+.top nav{display:flex;gap:22px;font-size:15px}.top nav a{text-decoration:none;color:var(--mute)}.top nav a:hover{color:var(--acc)}
+main>section,main>figure{max-width:var(--max);margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+.hero{padding-top:72px;padding-bottom:56px;max-width:820px!important;margin-left:max(24px,calc((100vw - var(--max))/2))!important}
+.kicker{font-size:14px;color:var(--acc);margin:0 0 18px}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;margin:0 0 24px}
+.lead{font-size:19px;color:#3b362f;max-width:60ch;margin:0 0 30px}
+.cta-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin:0}
+.btn{display:inline-block;background:var(--ink);color:var(--paper);padding:12px 22px;border-radius:3px;text-decoration:none;font-weight:600;font-size:16px}
+.btn:hover{background:var(--acc)}
+.note{color:var(--mute);font-size:15px}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff}
+.wide figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+.wide{padding-bottom:40px}
+h2{font-size:30px;line-height:1.2;margin:0 0 12px}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:56px;padding-top:64px;padding-bottom:64px;border-top:1px solid var(--line)}
+.side p{color:var(--mute);margin:0}
+.list{margin:0}.list div{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:170px 1fr;gap:20px}
+.list div:first-child{padding-top:0}
+dt{font-weight:600}dd{margin:0;color:#3b362f}
+.shots{padding-top:64px;padding-bottom:40px;border-top:1px solid var(--line)}
+.intro{color:var(--mute);margin:0 0 44px;max-width:62ch}
+.row{display:grid;grid-template-columns:1.7fr 1fr;gap:36px;align-items:center;margin-bottom:56px}
+.row.flip{grid-template-columns:1fr 1.7fr}.row.flip img{order:2}
+.row h3{font-size:22px;margin:0 0 8px}.row p{margin:0;color:#3b362f}
+.facts{padding-top:56px;padding-bottom:56px;border-top:1px solid var(--line)}
+.facts ul{list-style:none;padding:0;margin:24px 0 12px;display:flex;gap:48px;flex-wrap:wrap}
+.facts b{display:block;font:600 30px "Iowan Old Style",Palatino,Georgia,serif}
+.facts span{color:var(--mute);font-size:15px}
+.small{font-size:13px;color:var(--mute);margin:0}
+.price{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-top:64px;padding-bottom:88px;border-top:1px solid var(--line);align-items:start}
+.price p{color:#3b362f;max-width:46ch}
+.box{border:1px solid var(--ink);padding:28px;border-radius:3px;background:#fbf8f2}
+.amount{font-size:54px;line-height:1;margin:0 0 16px}.amount span{font-size:18px;color:var(--mute);font-weight:400}
+.box ul{padding-left:18px;margin:0 0 24px}.box li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--mute);font-size:14px}
+footer p{margin:0}
+@media(max-width:820px){.split,.price,.row,.row.flip{grid-template-columns:1fr;gap:20px}.row.flip img{order:0}.list div{grid-template-columns:1fr;gap:2px}.hero{padding-top:40px}}
